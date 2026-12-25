@@ -8,7 +8,7 @@ Project Team
 
 * Yusuf Eroğlu
 * Emir Server Ağar: https://github.com/EmirServer0
-* Adeep Soliman: https://github.com/Bombdeeb
+* Adeeb Soliman: https://github.com/Bombdeeb
 
 Technologies Used
 
